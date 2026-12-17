@@ -8648,3 +8648,27 @@ textarea.form-control {
             border-radius: 5px;
             margin-bottom: 10px;
         }
+
+/* EN / TR language switch */
+.lang-switch {
+  margin: 1.25rem 0 0;
+  font-size: 14px;
+  letter-spacing: 0.05em;
+}
+.lang-switch a { color: inherit; opacity: 0.65; text-decoration: none; }
+.lang-switch a:hover { opacity: 1; text-decoration: underline; }
+.lang-switch .lang-current { font-weight: 700; }
+.lang-switch .lang-sep { opacity: 0.5; margin: 0 0.25rem; }
+
+.lang-flag {
+  display: inline-block;
+  width: 20px;
+  height: 14px;
+  vertical-align: -2px;
+  margin-right: 4px;
+  border-radius: 2px;
+  box-shadow: 0 0 0 1px rgba(0,0,0,.15);
+}
+
+.ftco-footer .footer-subtitle {
+  color: #fff; }

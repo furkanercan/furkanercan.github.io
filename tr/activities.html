@@ -1,0 +1,1553 @@
+<!DOCTYPE html>
+<html lang="tr">
+		<!-- Cookiebot Data Privacy Consent Script -->
+  	<!-- Cookiebot ID should be set via environment variable or server-side configuration -->
+  	<!-- <script id="Cookiebot" src="https://consent.cookiebot.com/uc.js" data-cbid="YOUR_COOKIEBOT_ID" data-blockingmode="auto" type="text/javascript"></script> -->
+  	
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-9JVS3K0YL7"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+
+        gtag('config', 'G-9JVS3K0YL7');
+    </script>
+    <title>Akademik Faaliyetler | Furkan Ercan</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=1">
+	
+    <link href="https://fonts.googleapis.com/css?family=Poppins:300,400,500,600,700" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css?family=Montserrat:300,400,500,700" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="../css/open-iconic-bootstrap.min.css">
+    <link rel="stylesheet" href="../css/animate.css">
+    
+    <link rel="stylesheet" href="../css/owl.carousel.min.css">
+    <link rel="stylesheet" href="../css/owl.theme.default.min.css">
+    <link rel="stylesheet" href="../css/magnific-popup.css">
+
+    <link rel="stylesheet" href="../css/aos.css">
+
+    <link rel="stylesheet" href="../css/ionicons.min.css">
+
+    <link rel="stylesheet" href="../css/bootstrap-datepicker.css">
+    <link rel="stylesheet" href="../css/jquery.timepicker.css">
+
+    
+    <link rel="stylesheet" href="../css/flaticon.css">
+    <link rel="stylesheet" href="../css/icomoon.css">
+    <link rel="stylesheet" href="../css/style.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <!--<link rel="stylesheet" href="../css/academicons.min.css"/>-->
+    <link rel="stylesheet" href="../css/academicons.min.css">
+
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+        
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', 'Poppins', sans-serif;
+        }
+
+        .profile-img {
+            border-radius: 50%;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .profile-img:hover {
+            transform: scale(1.05);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+            cursor: pointer;
+        }
+
+        /* Modern Hero Section with Stats */
+        .activities-hero {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 50%, #f093fb 100%);
+            padding: 60px 20px;
+            margin: -20px auto 50px auto;
+            max-width: 1200px;
+            border-radius: 0 0 30px 30px;
+            color: white;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .activities-hero::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            right: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle, rgba(255,255,255,0.1) 0%, transparent 70%);
+            animation: pulse 15s ease-in-out infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); opacity: 0.5; }
+            50% { transform: scale(1.1); opacity: 0.8; }
+        }
+
+        .activities-hero h2 {
+            font-size: 3.5rem;
+            font-weight: 800;
+            margin: 0 0 20px 0;
+            text-shadow: 0 4px 20px rgba(0,0,0,0.2);
+            position: relative;
+            z-index: 1;
+            letter-spacing: -1px;
+        }
+
+        .activities-hero .hero-subtitle {
+            font-size: 1.3rem;
+            opacity: 0.95;
+            margin-bottom: 40px;
+            position: relative;
+            z-index: 1;
+            font-weight: 300;
+        }
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 30px;
+            max-width: 900px;
+            margin: 0 auto;
+            position: relative;
+            z-index: 1;
+        }
+
+        .stat-card {
+            background: rgba(255, 255, 255, 0.15);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            border-radius: 20px;
+            padding: 25px 20px;
+            text-align: center;
+            transition: all 0.3s ease;
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+        }
+
+        .stat-card:hover {
+            transform: translateY(-5px);
+            background: rgba(255, 255, 255, 0.25);
+            box-shadow: 0 12px 40px rgba(0, 0, 0, 0.2);
+        }
+
+        .stat-number {
+            display: block;
+            font-size: 3rem;
+            font-weight: 800;
+            margin-bottom: 8px;
+            text-shadow: 0 2px 10px rgba(0,0,0,0.2);
+        }
+
+        .stat-label {
+            display: block;
+            font-size: 0.9rem;
+            opacity: 0.9;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            font-weight: 500;
+        }
+
+        /* Modern Section Styling */
+        .activities-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px 60px;
+        }
+
+        .section-header {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 15px;
+            margin-bottom: 40px;
+            cursor: pointer;
+            user-select: none;
+            transition: all 0.3s ease;
+        }
+
+        .section-header:hover {
+            transform: translateX(5px);
+        }
+
+        .section-header h3 {
+            font-size: 2.2rem;
+            font-weight: 700;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin: 0;
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .section-icon {
+            font-size: 2rem;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .section-toggle {
+            font-size: 1.5rem;
+            color: #667eea;
+            transition: transform 0.3s ease;
+        }
+
+        .section-toggle.collapsed {
+            transform: rotate(-90deg);
+        }
+
+        .activities-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 25px;
+            margin-bottom: 50px;
+        }
+
+        .activity-card {
+            background: white;
+            border-radius: 20px;
+            padding: 30px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            border-left: 4px solid transparent;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .activity-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 4px;
+            height: 100%;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            transition: width 0.3s ease;
+        }
+
+        .activity-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 12px 40px rgba(102, 126, 234, 0.2);
+        }
+
+        .activity-card:hover::before {
+            width: 100%;
+            opacity: 0.05;
+        }
+
+        .activity-icon {
+            width: 60px;
+            height: 60px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            border-radius: 15px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 20px;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(102, 126, 234, 0.3);
+        }
+
+        .activity-icon i {
+            font-size: 1.8rem;
+            color: white;
+        }
+
+        .activity-card:hover .activity-icon {
+            transform: scale(1.1) rotate(5deg);
+            box-shadow: 0 6px 20px rgba(102, 126, 234, 0.4);
+        }
+
+        .activity-title {
+            font-size: 1.4rem;
+            font-weight: 700;
+            color: #2c3e50;
+            margin-bottom: 10px;
+            line-height: 1.3;
+        }
+
+        .activity-role {
+            font-size: 0.95rem;
+            font-weight: 600;
+            color: #667eea;
+            margin-bottom: 15px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .activity-description {
+            font-size: 0.95rem;
+            line-height: 1.7;
+            color: #5a6c7d;
+            margin-bottom: 20px;
+        }
+
+        .activity-description a {
+            color: #667eea;
+            text-decoration: none;
+            font-weight: 600;
+            transition: color 0.3s ease;
+            border-bottom: 1px solid transparent;
+        }
+
+        .activity-description a:hover {
+            color: #764ba2;
+            border-bottom-color: #764ba2;
+        }
+
+        .activity-period {
+            display: inline-block;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 8px 16px;
+            border-radius: 25px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            box-shadow: 0 4px 15px rgba(102, 126, 234, 0.3);
+        }
+
+        /* Compact List Style for Long Lists */
+        .compact-list {
+            background: white;
+            border-radius: 20px;
+            padding: 30px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+            margin-bottom: 30px;
+        }
+
+        .compact-list-item {
+            padding: 15px 20px;
+            border-bottom: 1px solid #f0f0f0;
+            transition: all 0.3s ease;
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .compact-list-item:last-child {
+            border-bottom: none;
+        }
+
+        .compact-list-item:hover {
+            background: linear-gradient(90deg, rgba(102, 126, 234, 0.05) 0%, transparent 100%);
+            padding-left: 30px;
+        }
+
+        .compact-list-item::before {
+            content: '▸';
+            color: #667eea;
+            font-weight: bold;
+            transition: transform 0.3s ease;
+        }
+
+        .compact-list-item:hover::before {
+            transform: translateX(5px);
+        }
+
+        .compact-list-title {
+            font-weight: 600;
+            color: #2c3e50;
+            flex: 1;
+        }
+
+        .compact-list-period {
+            color: #667eea;
+            font-size: 0.9rem;
+            font-weight: 500;
+        }
+
+        /* Collapsible Content */
+        .collapse-content {
+            margin-top: 20px;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .activities-hero h2 {
+                font-size: 2.5rem;
+            }
+
+            .activities-hero .hero-subtitle {
+                font-size: 1.1rem;
+            }
+
+            .stats-grid {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 20px;
+            }
+
+            .stat-number {
+                font-size: 2.5rem;
+            }
+
+            .activities-grid {
+                grid-template-columns: 1fr;
+                gap: 20px;
+            }
+
+            .section-header h3 {
+                font-size: 1.8rem;
+            }
+
+            .activities-container {
+                padding: 0 15px 40px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .activities-hero {
+                padding: 40px 15px;
+            }
+
+            .activities-hero h2 {
+                font-size: 2rem;
+            }
+
+            .stats-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .stat-number {
+                font-size: 2rem;
+            }
+        }
+
+        /* Modern Footer Styling */
+        .ftco-footer {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 50%, #f093fb 100%);
+            position: relative;
+            overflow: hidden;
+            padding: 0;
+        }
+
+        .ftco-footer::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: radial-gradient(circle at 30% 50%, rgba(255, 255, 255, 0.1) 0%, transparent 50%),
+                        radial-gradient(circle at 70% 80%, rgba(255, 255, 255, 0.08) 0%, transparent 50%);
+            animation: footerPulse 8s ease-in-out infinite;
+        }
+
+        @keyframes footerPulse {
+            0%, 100% { opacity: 0.5; transform: scale(1); }
+            50% { opacity: 0.8; transform: scale(1.05); }
+        }
+
+        .modern-footer {
+            padding: 4rem 2rem 2rem;
+            color: white;
+            position: relative;
+            z-index: 1;
+        }
+
+        .footer-title {
+            font-size: 3rem;
+            font-weight: 800;
+            margin-bottom: 1rem;
+            color: white;
+            text-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+            letter-spacing: -1px;
+            position: relative;
+            display: inline-block;
+        }
+
+        .footer-title::after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 4px;
+            background: white;
+            border-radius: 2px;
+            box-shadow: 0 2px 10px rgba(255, 255, 255, 0.5);
+        }
+
+        .footer-subtitle {
+            font-size: 1.2rem;
+            color: rgba(255, 255, 255, 0.9);
+            margin-bottom: 3rem;
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+            line-height: 1.7;
+            font-weight: 300;
+        }
+
+        .contact-info {
+            display: flex;
+            justify-content: center;
+            gap: 4rem;
+            margin-bottom: 3rem;
+            flex-wrap: wrap;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 0.8rem;
+            color: white;
+            font-weight: 500;
+            font-size: 1.1rem;
+            background: rgba(255, 255, 255, 0.15);
+            backdrop-filter: blur(10px);
+            padding: 1rem 1.5rem;
+            border-radius: 50px;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        .contact-item:hover {
+            transform: translateY(-3px);
+            background: rgba(255, 255, 255, 0.25);
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+        }
+
+        .contact-item i {
+            font-size: 1.3rem;
+            color: white;
+            filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.2));
+        }
+
+        .social-links {
+            display: flex;
+            justify-content: center;
+            gap: 1.5rem;
+            margin-bottom: 3rem;
+            flex-wrap: wrap;
+        }
+
+        .social-link {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 0.8rem;
+            color: white;
+            text-decoration: none;
+            padding: 1.5rem 1.8rem;
+            border-radius: 20px;
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            background: rgba(255, 255, 255, 0.15);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            min-width: 120px;
+            position: relative;
+            overflow: hidden;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        .social-link::before {
+            content: '';
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            width: 0;
+            height: 0;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.2);
+            transform: translate(-50%, -50%);
+            transition: width 0.6s ease, height 0.6s ease;
+        }
+
+        .social-link:hover::before {
+            width: 300px;
+            height: 300px;
+        }
+
+        .social-link:hover {
+            transform: translateY(-8px) scale(1.05);
+            background: rgba(255, 255, 255, 0.25);
+            border-color: rgba(255, 255, 255, 0.4);
+            color: white;
+            text-decoration: none;
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+        }
+
+        .social-link i {
+            font-size: 2rem;
+            color: white;
+            position: relative;
+            z-index: 1;
+            filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.2));
+            transition: transform 0.3s ease;
+        }
+
+        .social-link:hover i {
+            transform: scale(1.2) rotate(5deg);
+        }
+
+        .social-link span {
+            font-size: 0.95rem;
+            font-weight: 600;
+            position: relative;
+            z-index: 1;
+            letter-spacing: 0.5px;
+        }
+
+        .footer-divider {
+            width: 200px;
+            height: 3px;
+            background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.6), transparent);
+            margin: 3rem auto;
+            border-radius: 2px;
+            position: relative;
+        }
+
+        .footer-divider::before,
+        .footer-divider::after {
+            content: '';
+            position: absolute;
+            top: 50%;
+            width: 10px;
+            height: 10px;
+            background: white;
+            border-radius: 50%;
+            transform: translateY(-50%);
+            box-shadow: 0 0 10px rgba(255, 255, 255, 0.5);
+        }
+
+        .footer-divider::before {
+            left: -5px;
+        }
+
+        .footer-divider::after {
+            right: -5px;
+        }
+
+        .footer-copyright {
+            color: rgba(255, 255, 255, 0.9);
+            font-size: 1rem;
+            margin: 0;
+            font-weight: 400;
+            letter-spacing: 0.5px;
+        }
+
+        @media (max-width: 768px) {
+            .modern-footer {
+                padding: 3rem 1.5rem 1.5rem;
+            }
+
+            .footer-title {
+                font-size: 2.2rem;
+            }
+
+            .footer-subtitle {
+                font-size: 1rem;
+                margin-bottom: 2rem;
+            }
+
+            .contact-info {
+                flex-direction: column;
+                gap: 1rem;
+                margin-bottom: 2rem;
+            }
+
+            .contact-item {
+                font-size: 1rem;
+                padding: 0.8rem 1.2rem;
+            }
+            
+            .social-links {
+                gap: 1rem;
+                margin-bottom: 2rem;
+            }
+            
+            .social-link {
+                min-width: 100px;
+                padding: 1.2rem 1.5rem;
+            }
+
+            .social-link i {
+                font-size: 1.8rem;
+            }
+        }
+    </style>
+
+      <link rel="canonical" href="https://furkanercan.github.io/tr/activities.html">
+      <link rel="alternate" hreflang="en" href="https://furkanercan.github.io/activities.html">
+    <link rel="alternate" hreflang="tr" href="https://furkanercan.github.io/tr/activities.html">
+    <link rel="alternate" hreflang="x-default" href="https://furkanercan.github.io/activities.html">
+    <script src="../js/lang.js"></script>
+  </head>
+  <body>
+
+<div id="colorlib-page">
+		<a href="#" class="js-colorlib-nav-toggle colorlib-nav-toggle"><i></i></a>
+		<aside id="colorlib-aside" role="complementary" class="js-fullheight text-center">
+            <img src="../images/author6.jpeg" width="200" alt="Furkan" class="profile-img" style="transition: transform 0.3s ease;">
+			<h1 id="colorlib-logo"><a href="index.html">furkan ercan<span>.</span></a></h1>
+			<nav id="colorlib-main-menu" role="navigation">
+				<ul>
+					<li><a href="index.html">Ana Sayfa</a></li>
+					<li><a href="about.html">Hakkımda</a></li>
+					<li><a href="publications.html">Yayınlar</a></li>
+          <li><a href="projects.html">Etki</a></li>
+					<li class="colorlib-active"><a href="activities.html">Akademik Faaliyetler</a></li>
+					<li><a href="awards.html">Ödüller</a></li>
+					<!--<li><a href="#">Contact</a></li>-->
+				</ul>
+			</nav>
+			<div class="lang-switch"><a href="../activities.html" data-lang-choice="en" hreflang="en" lang="en"><svg class="lang-flag" viewBox="0 0 60 30" aria-hidden="true" focusable="false"><rect width="60" height="30" fill="#012169"/><path d="M0,0 L60,30 M60,0 L0,30" stroke="#fff" stroke-width="6"/><path d="M0,0 L60,30 M60,0 L0,30" stroke="#C8102E" stroke-width="2"/><path d="M30,0 V30 M0,15 H60" stroke="#fff" stroke-width="10"/><path d="M30,0 V30 M0,15 H60" stroke="#C8102E" stroke-width="6"/></svg> EN</a> <span class="lang-sep">|</span> <span class="lang-current"><svg class="lang-flag" viewBox="0 0 30 20" aria-hidden="true" focusable="false"><rect width="30" height="20" fill="#E30A17"/><circle cx="12.5" cy="10" r="5" fill="#fff"/><circle cx="13.5" cy="10" r="4" fill="#E30A17"/><path fill="#fff" d="M18.2,8.2 L18.8,10 L20.7,10 L19.2,11.1 L19.8,12.9 L18.2,11.8 L16.6,12.9 L17.2,11.1 L15.7,10 L17.6,10 Z"/></svg> TR</span></div>
+
+			<div class="colorlib-footer">
+				<ul>
+					<li><a href="https://www.linkedin.com/in/furkanercan/" target="_blank"><i class="fa fa-linkedin-square" style="font-size:24px"></i></a></li>
+					<li><a href="https://scholar.google.ca/citations?user=GICY-10AAAAJ&hl=en" target="_blank"><i class="ai ai-google-scholar" style="font-size:24px"></i></a></li>
+					<li><a href="https://orcid.org/0000-0003-0599-1766" target="_blank"><i class="ai ai-orcid" style="font-size:24px"></i></a></li>
+					<li><a href="https://www.researchgate.net/profile/Furkan_Ercan" target="_blank"><i class="ai ai-researchgate-square" style="font-size:24px"></i></a></li>
+					<li><a href="https://twitter.com/furkanercan88" target="_blank"><i class="icon-twitter" style="font-size:24px"></i></a></li>
+					<li><a href="https://500px.com/furkanercan" target="_blank"><i class="fa fa-500px" style="font-size:24px"></i></a></li>
+					<li><a href="https://github.com/furkanercan" target="_blank"><i class="fa fa-github" aria-hidden="true" style="font-size:24px"></i></a></li>
+					<!-- <li><a href="https://www.instagram.com/furkanercan/" target="_blank"><i class="icon-instagram" style="font-size:24px"></i></a></li> -->
+				</ul>
+				<p><!-- Link back to Colorlib can't be removed. Template is licensed under CC BY 3.0. -->
+			  <!-- Copyright &copy;<script>document.write(new Date().getFullYear());</script> All rights reserved | This template is made with <i class="icon-heart" aria-hidden="true"></i> by <a href="https://colorlib.com" target="_blank">Colorlib</a> -->
+				
+			</div>
+		</aside> <!-- END COLORLIB-ASIDE -->
+		<div id="colorlib-main">
+			<section class="ftco-section-2">
+				<div class="photography">
+					<div class="yes-gutters">
+						<div class="activities-container">
+							<!-- Hero Section with Stats -->
+							<div class="activities-hero">
+								<h2>Akademik Faaliyetler</h2>
+								<p class="hero-subtitle">Kablosuz haberleşme topluluğundaki mesleki katkılar, liderlik rolleri ve akademik hizmetler</p>
+								<div class="stats-grid">
+									<div class="stat-card">
+										<span class="stat-number" data-count="2">0</span>
+										<span class="stat-label">Editoryal Görevler</span>
+									</div>
+									<div class="stat-card">
+										<span class="stat-label">Yaklaşık</span>
+										<span class="stat-number" data-count="250">0</span>
+										<span class="stat-label">değerlendirilen makale</span>
+									</div>
+									<div class="stat-card">
+										<span class="stat-number" data-count="40">0</span>
+										<span class="stat-label">Hakemlik Yapılan Farklı Dergi</span>
+									</div>
+									<div class="stat-card">
+										<span class="stat-number" data-count="15">0</span>
+										<span class="stat-label">Hakemlik Yapılan Farklı Konferans</span>
+									</div>
+									<div class="stat-card">
+										<span class="stat-number" data-count="8">0</span>
+										<span class="stat-label">TPC Görevleri</span>
+									</div>
+									<div class="stat-card">
+										<span class="stat-number" data-count="10">0</span>
+										<span class="stat-label">Verilen Dersler</span>
+									</div>
+									<div class="stat-card">
+										<span class="stat-number" data-count="15">0</span>
+										<span class="stat-label">Liderlik Rolleri</span>
+									</div>
+								</div>
+							</div>
+
+							<!-- Editorship Section -->
+							<div class="activities-section">
+								<div class="section-header" data-bs-toggle="collapse" data-bs-target="#editorshipCollapse" aria-expanded="true">
+									<span class="section-icon">📝</span>
+									<h3>Editörlük</h3>
+									<span class="section-toggle">▼</span>
+								</div>
+								<div class="collapse show" id="editorshipCollapse">
+									<div class="activities-grid">
+										<div class="activity-card">
+											<div class="activity-icon">
+												<i class="ai ai-google-scholar"></i>
+											</div>
+											<h3 class="activity-title">IEEE Communications Letters</h3>
+											<p class="activity-role">Associate Editor</p>
+											<p class="activity-description">Kanal kodlama makalelerinin hakem değerlendirme sürecini yöneterek iletişim araştırma topluluğuna teknik titizlik, editoryal kalite ve etkili katkılar sağlanmasını gözetiyor</p>
+											<div class="activity-period">2023 - Present</div>
+										</div>
+
+										<div class="activity-card">
+											<div class="activity-icon">
+												<i class="fa fa-file-text"></i>
+											</div>
+											<h3 class="activity-title">Sensors Journal</h3>
+											<p class="activity-role">Baş Konuk Editör</p>
+											<p class="activity-description">"VLSI Architectures for Wireless Communications and Digital Signal Processing" özel sayısının Baş Konuk Editörü</p>
+											<div class="activity-period">2023</div>
+										</div>
+									</div>
+								</div>
+							</div>
+
+							<!-- Journal Reviewing Section -->
+							<div class="activities-section">
+								<div class="section-header" data-bs-toggle="collapse" data-bs-target="#journalReviewingCollapse" aria-expanded="true">
+									<span class="section-icon">📚</span>
+									<h3>Dergi Hakemliği</h3>
+									<span class="section-toggle">▼</span>
+								</div>
+								<div class="collapse show" id="journalReviewingCollapse">
+									<div class="compact-list">
+										<div class="compact-list-item">
+											<span class="compact-list-title">IEEE Transactions on Communications</span>
+											<span class="compact-list-period">2019 - Present</span>
+										</div>
+										<div class="compact-list-item">
+											<span class="compact-list-title">IEEE Transactions on Signal Processing</span>
+											<span class="compact-list-period">2019 - Present</span>
+										</div>
+										<div class="compact-list-item">
+											<span class="compact-list-title">IEEE Transactions on Vehicular Technology</span>
+											<span class="compact-list-period">2019 - Present</span>
+										</div>
+										<div class="compact-list-item">
+											<span class="compact-list-title">IEEE Transactions on Circuits and Systems I: Regular Papers</span>
+											<span class="compact-list-period">2019 - Present</span>
+										</div>
+										<div class="compact-list-item">
+											<span class="compact-list-title">IEEE Transactions on Circuits and Systems II: Express Briefs</span>
+											<span class="compact-list-period">2019 - Present</span>
+										</div>
+										<div class="compact-list-item">
+											<span class="compact-list-title">IEEE Transactions on Aerospace and Electronic Systems</span>
+											<span class="compact-list-period">2019 - Present</span>
+										</div>
+										<div class="compact-list-item">
+											<span class="compact-list-title">IEEE Transactions on Cognitive Communications and Networking</span>
+											<span class="compact-list-period">2019 - Present</span>
+										</div>
+										<div class="compact-list-item">
+											<span class="compact-list-title">IEEE Transactions on Consumer Electronics</span>
+											<span class="compact-list-period">2019 - Present</span>
+										</div>
+										<div class="compact-list-item">
+											<span class="compact-list-title">IEEE Transactions on Reliability</span>
+											<span class="compact-list-period">2019 - Present</span>
+										</div>
+										<div class="compact-list-item">
+											<span class="compact-list-title">IEEE Transactions on Green Communications and Networking</span>
+											<span class="compact-list-period">2019 - Present</span>
+										</div>
+										<div class="compact-list-item">
+											<span class="compact-list-title">IEEE Transactions on VLSI</span>
+											<span class="compact-list-period">2019 - Present</span>
+										</div>
+										<div class="compact-list-item">
+											<span class="compact-list-title">IEEE Access</span>
+											<span class="compact-list-period">2019 - Present</span>
+										</div>
+										<div class="compact-list-item">
+											<span class="compact-list-title">IEEE Communications Letters</span>
+											<span class="compact-list-period">2019 - Present</span>
+										</div>
+										<div class="compact-list-item">
+											<span class="compact-list-title">IEEE Networking Letters</span>
+											<span class="compact-list-period">2019 - Present</span>
+										</div>
+										<div class="compact-list-item">
+											<span class="compact-list-title">IEEE Communications Magazine</span>
+											<span class="compact-list-period">2019 - Present</span>
+										</div>
+										<div class="compact-list-item">
+											<span class="compact-list-title">IEEE Industrial Electronics Magazine</span>
+											<span class="compact-list-period">2019 - Present</span>
+										</div>
+										<div class="compact-list-item">
+											<span class="compact-list-title">IEEE Open Journal of the Communications Society</span>
+											<span class="compact-list-period">2019 - Present</span>
+										</div>
+										<div class="compact-list-item">
+											<span class="compact-list-title">IEEE Systems Journal</span>
+											<span class="compact-list-period">2019 - Present</span>
+										</div>
+										<div class="compact-list-item">
+											<span class="compact-list-title">Canadian Journal of Electrical and Computer Engineering</span>
+											<span class="compact-list-period">2019 - Present</span>
+										</div>
+										<div class="compact-list-item">
+											<span class="compact-list-title">Electronics Letters</span>
+											<span class="compact-list-period">2019 - Present</span>
+										</div>
+										<div class="compact-list-item">
+											<span class="compact-list-title">IET Communications</span>
+											<span class="compact-list-period">2019 - Present</span>
+										</div>
+										<div class="compact-list-item">
+											<span class="compact-list-title">IET Circuits, Devices and Systems</span>
+											<span class="compact-list-period">2019 - Present</span>
+										</div>
+										<div class="compact-list-item">
+											<span class="compact-list-title">Elsevier Digital Signal Processing</span>
+											<span class="compact-list-period">2019 - Present</span>
+										</div>
+										<div class="compact-list-item">
+											<span class="compact-list-title">Elsevier Physical Communication</span>
+											<span class="compact-list-period">2019 - Present</span>
+										</div>
+										<div class="compact-list-item">
+											<span class="compact-list-title">Elsevier Microelectronics Journal</span>
+											<span class="compact-list-period">2019 - Present</span>
+										</div>
+										<div class="compact-list-item">
+											<span class="compact-list-title">Elsevier Microprocessors and Microsystems</span>
+											<span class="compact-list-period">2019 - Present</span>
+										</div>
+										<div class="compact-list-item">
+											<span class="compact-list-title">Wiley Transactions on Emerging Telecommunications Technologies</span>
+											<span class="compact-list-period">2019 - Present</span>
+										</div>
+										<div class="compact-list-item">
+											<span class="compact-list-title">Wiley Journal of Electrical and Computer Engineering</span>
+											<span class="compact-list-period">2019 - Present</span>
+										</div>
+										<div class="compact-list-item">
+											<span class="compact-list-title">IETE Journal of Research</span>
+											<span class="compact-list-period">2019 - Present</span>
+										</div>
+										<div class="compact-list-item">
+											<span class="compact-list-title">Engineering Science and Technology, an International Journal</span>
+											<span class="compact-list-period">2019 - Present</span>
+										</div>
+										<div class="compact-list-item">
+											<span class="compact-list-title">Journal of Communications and Networks</span>
+											<span class="compact-list-period">2019 - Present</span>
+										</div>
+										<div class="compact-list-item">
+											<span class="compact-list-title">Science China Information Sciences</span>
+											<span class="compact-list-period">2019 - Present</span>
+										</div>
+										<div class="compact-list-item">
+											<span class="compact-list-title">MDPI Sensors</span>
+											<span class="compact-list-period">2019 - Present</span>
+										</div>
+										<div class="compact-list-item">
+											<span class="compact-list-title">PLOS ONE</span>
+											<span class="compact-list-period">2019 - Present</span>
+										</div>
+									</div>
+								</div>
+							</div>
+
+							<!-- Conference Reviewing Section -->
+							<div class="activities-section">
+								<div class="section-header" data-bs-toggle="collapse" data-bs-target="#conferenceReviewingCollapse" aria-expanded="true">
+									<span class="section-icon">🎯</span>
+									<h3>Konferans Hakemliği</h3>
+									<span class="section-toggle">▼</span>
+								</div>
+								<div class="collapse show" id="conferenceReviewingCollapse">
+									<div class="compact-list">
+										<div class="compact-list-item">
+											<span class="compact-list-title">IEEE GLOBECOM</span>
+											<span class="compact-list-period">2022 - 2026</span>
+										</div>
+                                        <div class="compact-list-item">
+											<span class="compact-list-title">IEEE International Conference on Acoustics, Speech, and Signal Processing (ICASSP)</span>
+											<span class="compact-list-period">2024-2026</span>
+										</div>
+										<div class="compact-list-item">
+											<span class="compact-list-title">IEEE Wireless Communications and Networking Conference (WCNC)</span>
+											<span class="compact-list-period">2017-2025</span>
+										</div>
+										<div class="compact-list-item">
+											<span class="compact-list-title">IEEE Vehicular Technology Conference - Spring</span>
+											<span class="compact-list-period">2022-2023</span>
+										</div>
+										
+										<div class="compact-list-item">
+											<span class="compact-list-title">IEEE International Conference on Communications (ICC)</span>
+											<span class="compact-list-period">2019</span>
+										</div>
+										<div class="compact-list-item">
+											<span class="compact-list-title">IEEE/CIC International Conference on Communications in China (ICCC)</span>
+											<span class="compact-list-period">2019</span>
+										</div>
+										<div class="compact-list-item">
+											<span class="compact-list-title">International Symposium on Turbo Codes & Iterative Information Processing (ISTC)</span>
+											<span class="compact-list-period">2018</span>
+										</div>
+										<div class="compact-list-item">
+											<span class="compact-list-title">IEEE International Symposium on Information Theory (ISIT)</span>
+											<span class="compact-list-period">2017</span>
+										</div>
+									</div>
+								</div>
+							</div>
+
+							<!-- TPC Duties Section -->
+							<div class="activities-section">
+								<div class="section-header" data-bs-toggle="collapse" data-bs-target="#tpcDutiesCollapse" aria-expanded="true">
+									<span class="section-icon">🎤</span>
+									<h3>TPC Görevleri</h3>
+									<span class="section-toggle">▼</span>
+								</div>
+								<div class="collapse show" id="tpcDutiesCollapse">
+									<div class="activities-grid">
+										<div class="activity-card">
+											<div class="activity-icon">
+												<i class="fa fa-microphone"></i>
+											</div>
+											<h3 class="activity-title">IEEE GLOBECOM 2025</h3>
+											<p class="activity-role">Wireless Communications İzlek TPC</p>
+											<p class="activity-description">Önde gelen küresel haberleşme konferansında Teknik Program Komitesi üyesi</p>
+											<div class="activity-period">2025</div>
+										</div>
+
+										<div class="activity-card">
+											<div class="activity-icon">
+												<i class="fa fa-microphone"></i>
+											</div>
+											<h3 class="activity-title">IEEE GLOBECOM 2024</h3>
+											<p class="activity-role">Wireless Communications İzlek TPC</p>
+											<p class="activity-description">Kablosuz haberleşme için Teknik Program Komitesi üyesi</p>
+											<div class="activity-period">2024</div>
+										</div>
+
+										<div class="activity-card">
+											<div class="activity-icon">
+												<i class="fa fa-microphone"></i>
+											</div>
+											<h3 class="activity-title">IEEE VTC Spring 2023</h3>
+											<p class="activity-role">İletişim için ML ve Yapay Zekâ İzleği</p>
+											<p class="activity-description">İletişimde makine öğrenmesi için Teknik Program Komitesi</p>
+											<div class="activity-period">2023</div>
+										</div>
+
+										<div class="activity-card">
+											<div class="activity-icon">
+												<i class="fa fa-microphone"></i>
+											</div>
+											<h3 class="activity-title">IEEE VTC Spring 2023</h3>
+											<p class="activity-role">İletim ve Alım Teknikleri</p>
+											<p class="activity-description">İletim ve alım teknikleri için Teknik Program Komitesi</p>
+											<div class="activity-period">2023</div>
+										</div>
+
+										<div class="activity-card">
+											<div class="activity-icon">
+												<i class="fa fa-microphone"></i>
+											</div>
+											<h3 class="activity-title">IEEE INFOCOM 2023</h3>
+											<p class="activity-role">5G ve Ötesi Kablosuz Güvenlik İzleği</p>
+											<p class="activity-description">Kablosuz güvenlik için Teknik Program Komitesi</p>
+											<div class="activity-period">2023</div>
+										</div>
+
+										<div class="activity-card">
+											<div class="activity-icon">
+												<i class="fa fa-microphone"></i>
+											</div>
+											<h3 class="activity-title">IEEE GLOBECOM 2022</h3>
+											<p class="activity-role">5G ve Ötesi Kablosuz Güvenlik Başkanı</p>
+											<p class="activity-description">Kablosuz güvenlik izleğinin organizasyonuna ve yönetimine liderlik etti</p>
+											<div class="activity-period">2022</div>
+										</div>
+
+										<div class="activity-card">
+											<div class="activity-icon">
+												<i class="fa fa-microphone"></i>
+											</div>
+											<h3 class="activity-title">IEEE VTC Fall 2022</h3>
+											<p class="activity-role">İnsansız Hava Aracı Haberleşmesi, Araç Ağları ve Telematik</p>
+											<p class="activity-description">İHA haberleşmesi ve araç ağları için Teknik Program Komitesi</p>
+											<div class="activity-period">2022</div>
+										</div>
+
+										<div class="activity-card">
+											<div class="activity-icon">
+												<i class="fa fa-microphone"></i>
+											</div>
+											<h3 class="activity-title">IEEE VTC Spring 2022</h3>
+											<p class="activity-role">İletişim için ML ve Yapay Zekâ İzleği</p>
+											<p class="activity-description">İletişimde makine öğrenmesi için Teknik Program Komitesi</p>
+											<div class="activity-period">2022</div>
+										</div>
+									</div>
+								</div>
+							</div>
+
+							<!-- Tutoring Section -->
+							<div class="activities-section">
+								<div class="section-header" data-bs-toggle="collapse" data-bs-target="#tutoringCollapse" aria-expanded="true">
+									<span class="section-icon">🎓</span>
+									<h3>Teaching & Mentoring</h3>
+									<span class="section-toggle">▼</span>
+								</div>
+								<div class="collapse show" id="tutoringCollapse">
+									<div class="activities-grid">
+										<div class="activity-card">
+											<div class="activity-icon">
+												<i class="fa fa-graduation-cap"></i>
+											</div>
+											<h3 class="activity-title">Bilgisayar Organizasyonu</h3>
+											<p class="activity-role">McGill University | ECSE 234</p>
+											<p class="activity-description">Bilgisayar mimarisi ve organizasyon ilkelerini öğretti</p>
+											<div class="activity-period">2017 - 2020</div>
+										</div>
+
+										<div class="activity-card">
+											<div class="activity-icon">
+												<i class="fa fa-graduation-cap"></i>
+											</div>
+											<h3 class="activity-title">Dijital Mantık</h3>
+											<p class="activity-role">McGill University | ECSE 222</p>
+											<p class="activity-description">Dijital mantık tasarımı ve uygulamasını öğretti</p>
+											<div class="activity-period">2019 - 2020</div>
+										</div>
+
+										<div class="activity-card">
+											<div class="activity-icon">
+												<i class="fa fa-graduation-cap"></i>
+											</div>
+											<h3 class="activity-title">Dijital Sistemler</h3>
+											<p class="activity-role">McGill University | ECSE 325</p>
+											<p class="activity-description">Dijital sistem tasarımı ve analizine liderlik etti</p>
+											<div class="activity-period">2018 - 2019</div>
+										</div>
+
+										<div class="activity-card">
+											<div class="activity-icon">
+												<i class="fa fa-graduation-cap"></i>
+											</div>
+											<h3 class="activity-title">Dijital Sistem Tasarımı</h3>
+											<p class="activity-role">McGill University | ECSE 323</p>
+											<p class="activity-description">Dijital sistem tasarımı ilke ve uygulamalarını öğretti</p>
+											<div class="activity-period">2015 - 2017</div>
+										</div>
+
+										<div class="activity-card">
+											<div class="activity-icon">
+												<i class="fa fa-graduation-cap"></i>
+											</div>
+											<h3 class="activity-title">Bilgisayar Mimarisi I</h3>
+											<p class="activity-role">Middle East Technical University</p>
+											<p class="activity-description">Bilgisayar mimarisinin temellerini öğretti</p>
+											<div class="activity-period">2013 - 2015</div>
+										</div>
+
+										<div class="activity-card">
+											<div class="activity-icon">
+												<i class="fa fa-graduation-cap"></i>
+											</div>
+											<h3 class="activity-title">Bilgisayar Mimarisi II</h3>
+											<p class="activity-role">Middle East Technical University</p>
+											<p class="activity-description">İleri bilgisayar mimarisi kavramları ve tasarımı</p>
+											<div class="activity-period">2013 - 2015</div>
+										</div>
+
+										<div class="activity-card">
+											<div class="activity-icon">
+												<i class="fa fa-graduation-cap"></i>
+											</div>
+											<h3 class="activity-title">VLSI Tasarımı</h3>
+											<p class="activity-role">Middle East Technical University</p>
+											<p class="activity-description">Çok büyük ölçekli tümleşik devre tasarım ilkelerini öğretti</p>
+											<div class="activity-period">2013 - 2015</div>
+										</div>
+
+										<div class="activity-card">
+											<div class="activity-icon">
+												<i class="fa fa-graduation-cap"></i>
+											</div>
+											<h3 class="activity-title">Analog Elektronik</h3>
+											<p class="activity-role">Middle East Technical University</p>
+											<p class="activity-description">Analog elektronik tasarımı ve analizini öğretti</p>
+											<div class="activity-period">2012 - 2015</div>
+										</div>
+
+										<div class="activity-card">
+											<div class="activity-icon">
+												<i class="fa fa-graduation-cap"></i>
+											</div>
+											<h3 class="activity-title">Dijital Elektronik</h3>
+											<p class="activity-role">Middle East Technical University</p>
+											<p class="activity-description">Dijital elektronik ilkeleri ve devre tasarımını öğretti</p>
+											<div class="activity-period">2012 - 2015</div>
+										</div>
+
+										<div class="activity-card">
+											<div class="activity-icon">
+												<i class="fa fa-graduation-cap"></i>
+											</div>
+											<h3 class="activity-title">Mantık Tasarımı</h3>
+											<p class="activity-role">Middle East Technical University</p>
+											<p class="activity-description">Mantık tasarımının temelleri ve uygulamalarını öğretti</p>
+											<div class="activity-period">2012 - 2015</div>
+										</div>
+									</div>
+								</div>
+							</div>
+
+							<!-- Professional Volunteering & Leadership Section -->
+							<div class="activities-section">
+								<div class="section-header" data-bs-toggle="collapse" data-bs-target="#leadershipCollapse" aria-expanded="true">
+									<span class="section-icon">👥</span>
+									<h3>Liderlik</h3>
+									<span class="section-toggle">▼</span>
+								</div>
+								<div class="collapse show" id="leadershipCollapse">
+									<div class="activities-grid">
+										<div class="activity-card">
+											<div class="activity-icon">
+												<i class="fa fa-users"></i>
+											</div>
+											<h3 class="activity-title">Future Networks World Forum 2023</h3>
+											<p class="activity-role">Sanayi Forumu ve Panelleri Eş Başkanı</p>
+											<p class="activity-description">Sanayi forumlarına ve panellerine eş başkanlık etti: <a href="https://fnwf2023.ieee.org/" target="_blank">IEEE Future Networks World Forum 2023</a></p>
+											<div class="activity-period">2023</div>
+										</div>
+
+										<div class="activity-card">
+											<div class="activity-icon">
+												<i class="fa fa-users"></i>
+											</div>
+											<h3 class="activity-title">IEEE GLOBECOM 2022</h3>
+											<p class="activity-role">5G ve Ötesi Kablosuz Güvenlik Başkanı</p>
+											<p class="activity-description">Kablosuz güvenlik izleğinin organizasyonuna ve yönetimine liderlik etti: <a href="https://globecom2022.ieee-globecom.org/" target="_blank">IEEE GLOBECOM 2022</a></p>
+											<div class="activity-period">2022</div>
+										</div>
+
+										<div class="activity-card">
+											<div class="activity-icon">
+												<i class="fa fa-users"></i>
+											</div>
+											<h3 class="activity-title">IEEE Future Networks World Forum 2022</h3>
+											<p class="activity-role">Akademi ve Sanayi Demo Başkanı</p>
+											<p class="activity-description">Sanayi ve akademik demoları koordine etti: <a href="https://fnwf.ieee.org/" target="_blank">IEEE Future Networks World Forum 2022</a></p>
+											<div class="activity-period">2022</div>
+										</div>
+
+										<div class="activity-card">
+											<div class="activity-icon">
+												<i class="fa fa-users"></i>
+											</div>
+											<h3 class="activity-title">IEEE Vehicular Technology Conference Spring/Fall 2022</h3>
+											<p class="activity-role">Teknik Program Başkanı</p>
+											<p class="activity-description">Teknik program organizasyonuna liderlik etti: <a href="https://events.vtsociety.org/vtc2022-fall/" target="_blank">IEEE VTC 2022</a></p>
+											<div class="activity-period">2022</div>
+										</div>
+
+										<div class="activity-card">
+											<div class="activity-icon">
+												<i class="fa fa-users"></i>
+											</div>
+											<h3 class="activity-title">IEEE Wireless Communications Technical Committee</h3>
+											<p class="activity-role">Aktif Üye</p>
+											<p class="activity-description">Kablosuz haberleşme teknolojisi ve standartlarının ilerlemesine katkıda bulunuyor</p>
+											<div class="activity-period">2022</div>
+										</div>
+
+										<div class="activity-card">
+											<div class="activity-icon">
+												<i class="fa fa-users"></i>
+											</div>
+											<h3 class="activity-title">IEEE Montreal Section</h3>
+											<p class="activity-role">Başkan Yardımcısı</p>
+											<p class="activity-description">Yerel IEEE bölümünde, etkinlikler düzenleyen ve mühendislik topluluğunu destekleyen liderlik rolü</p>
+											<div class="activity-period">2021</div>
+										</div>
+
+										<div class="activity-card">
+											<div class="activity-icon">
+												<i class="fa fa-users"></i>
+											</div>
+											<h3 class="activity-title">IEEE 5G World Forum 2021</h3>
+											<p class="activity-role">Sanayi Demo/Sergi Eş Başkanı</p>
+											<p class="activity-description">Sanayi demolarına ve sergilerine eş başkanlık etti: <a href="https://furkanercan.github.io/images/Furkan_5GWF2021.jpg" target="_blank">IEEE 5G World Forum 2021</a></p>
+											<div class="activity-period">2021</div>
+										</div>
+
+										<div class="activity-card">
+											<div class="activity-icon">
+												<i class="fa fa-users"></i>
+											</div>
+											<h3 class="activity-title">IEEE Montreal Section Keynote Event 2021</h3>
+											<p class="activity-role">Baş Organizatör ve Panelist</p>
+											<p class="activity-description">IEEE Montreal Bölümü Keynote Etkinliği'nin organizasyonuna liderlik etti ve panelist olarak görev yaptı</p>
+											<div class="activity-period">2021</div>
+										</div>
+
+										<div class="activity-card">
+											<div class="activity-icon">
+												<i class="fa fa-users"></i>
+											</div>
+											<h3 class="activity-title">IEEE ICC 2021 Women in Engineering Panel</h3>
+											<p class="activity-role">Teknik Organizasyon Komitesi</p>
+											<p class="activity-description">IEEE ICC 2021'de Women in Engineering panelinin organizasyonunu yaptı ve destekledi</p>
+											<div class="activity-period">2021</div>
+										</div>
+
+										<div class="activity-card">
+											<div class="activity-icon">
+												<i class="fa fa-users"></i>
+											</div>
+											<h3 class="activity-title">Montréal Türk Topluluk Merkezi</h3>
+											<p class="activity-role">Gönüllü Eğitmen</p>
+											<p class="activity-description">Üniversite öncesi eğitim programlarında gönüllü eğitmen</p>
+											<div class="activity-period">2018</div>
+										</div>
+
+										<div class="activity-card">
+											<div class="activity-icon">
+												<i class="fa fa-users"></i>
+											</div>
+											<h3 class="activity-title">IEEE Global Conference on Signal and Information Processing (GlobalSIP)</h3>
+											<p class="activity-role">Gönüllü Koordinatör</p>
+											<p class="activity-description">5. IEEE Global Conference on Signal and Information Processing'deki gönüllü faaliyetleri koordine etti</p>
+											<div class="activity-period">2017</div>
+										</div>
+
+										<div class="activity-card">
+											<div class="activity-icon">
+												<i class="fa fa-users"></i>
+											</div>
+											<h3 class="activity-title">McGill IEEE Women in Engineering (WIE)</h3>
+											<p class="activity-role">Kurucu Üye</p>
+											<p class="activity-description">McGill'de kadınların mühendislikteki katılımını kurdu ve teşvik etti</p>
+											<div class="activity-period">2017</div>
+										</div>
+
+										<div class="activity-card">
+											<div class="activity-icon">
+												<i class="fa fa-users"></i>
+											</div>
+											<h3 class="activity-title">McGill IEEE Student Branch</h3>
+											<p class="activity-role">Başkan</p>
+											<p class="activity-description">Öğrenci faaliyetleri ve mesleki gelişim girişimlerine liderlik etti</p>
+											<div class="activity-period">2017</div>
+										</div>
+
+										<div class="activity-card">
+											<div class="activity-icon">
+												<i class="fa fa-users"></i>
+											</div>
+											<h3 class="activity-title">3rd IEEE International Conference on Energy Aware Computing Systems (ICEAC)</h3>
+											<p class="activity-role">Teknik Organizasyon</p>
+											<p class="activity-description">Konferansın teknik yönlerini organize etti</p>
+											<div class="activity-period">2012</div>
+										</div>
+
+										<div class="activity-card">
+											<div class="activity-icon">
+												<i class="fa fa-users"></i>
+											</div>
+											<h3 class="activity-title">IEEE METU NCC Student Branch</h3>
+											<p class="activity-role">Kurucu/Başkan</p>
+											<p class="activity-description">IEEE öğrenci topluluğunu kurdu ve ilk başkanı oldu</p>
+											<div class="activity-period">2011</div>
+										</div>
+
+										<div class="activity-card">
+											<div class="activity-icon">
+												<i class="fa fa-users"></i>
+											</div>
+											<h3 class="activity-title">Mediterranean Microwave Symposium (MMS)</h3>
+											<p class="activity-role">Teknik Organizasyon</p>
+											<p class="activity-description">Sempozyumun teknik yönlerini organize etti</p>
+											<div class="activity-period">2011</div>
+										</div>
+									</div>
+								</div>
+							</div>
+
+						</div>
+					</div>
+				</div>
+			</section>
+    <footer class="ftco-footer ftco-bg-dark ftco-section">
+        <div class="container px-md-5">
+            <div class="row mb-5">
+                <div class="col-md-12 text-center">
+                    <div class="modern-footer">
+                        <h2 class="footer-title">Bağlanalım!</h2>
+                        <p class="footer-subtitle">İş birliği, araştırma fırsatları veya teknoloji hakkında sohbet için benimle iletişime geçebilirsiniz.</p>
+                        
+                        <div class="contact-info">
+                            <div class="contact-item">
+                                <i class="fa fa-envelope"></i>
+                                <span id="email-display"></span>
+                            </div>
+                            <div class="contact-item">
+                                <i class="fa fa-map-marker"></i>
+                                <span>Boston, MA</span>
+                            </div>
+                        </div>
+
+                        <div class="social-links">
+                            <a href="https://www.linkedin.com/in/furkanercan/" target="_blank" class="social-link">
+                                <i class="fa fa-linkedin-square"></i>
+                                <span>LinkedIn</span>
+                            </a>
+                            <a href="https://scholar.google.ca/citations?user=GICY-10AAAAJ&hl=en" target="_blank" class="social-link">
+                                <i class="ai ai-google-scholar"></i>
+                                <span>Google Scholar</span>
+                            </a>
+                            <a href="https://github.com/furkanercan" target="_blank" class="social-link">
+                                <i class="fa fa-github"></i>
+                                <span>GitHub</span>
+                            </a>
+                            <a href="https://twitter.com/furkanercan88" target="_blank" class="social-link">
+                                <i class="icon-twitter"></i>
+                                <span>Twitter</span>
+                            </a>
+                        </div>
+
+                        <div class="footer-divider"></div>
+                        
+                        <p class="footer-copyright">
+                            © <script>document.write(new Date().getFullYear());</script> Furkan Ercan. Tüm hakları saklıdır.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+		</div><!-- END COLORLIB-MAIN -->
+	</div><!-- END COLORLIB-PAGE -->
+
+  <!-- loader -->
+  <div id="ftco-loader" class="show fullscreen"><svg class="circular" width="48px" height="48px"><circle class="path-bg" cx="24" cy="24" r="22" fill="none" stroke-width="4" stroke="#eeeeee"/><circle class="path" cx="24" cy="24" r="22" fill="none" stroke-width="4" stroke-miterlimit="10" stroke="#F96D00"/></svg></div>
+
+
+  <script src="../js/jquery.min.js"></script>
+  <script src="../js/jquery-migrate-3.0.1.min.js"></script>
+  <script src="../js/popper.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="../js/bootstrap.min.js"></script>
+  <script src="../js/jquery.easing.1.3.js"></script>
+  <script src="../js/jquery.waypoints.min.js"></script>
+  <script src="../js/jquery.stellar.min.js"></script>
+  <script src="../js/owl.carousel.min.js"></script>
+  <script src="../js/jquery.magnific-popup.min.js"></script>
+  <script src="../js/aos.js"></script>
+  <script src="../js/jquery.animateNumber.min.js"></script>
+  <script src="../js/bootstrap-datepicker.js"></script>
+  <script src="../js/jquery.timepicker.min.js"></script>
+  <script src="../js/scrollax.min.js"></script>
+  <!-- Google Maps API key should be set via environment variable or server-side configuration -->
+  <!-- <script src="https://maps.googleapis.com/maps/api/js?key=YOUR_API_KEY&sensor=false"></script> -->
+  <script src="../js/google-map.js"></script>
+  <script src="../js/main.js"></script>
+  
+  <script>
+    // Animated counter for stats
+    function animateCounter(element) {
+        const target = parseInt(element.getAttribute('data-count'));
+        const duration = 2000;
+        const increment = target / (duration / 16);
+        let current = 0;
+        
+        const timer = setInterval(() => {
+            current += increment;
+            if (current >= target) {
+                element.textContent = target;
+                clearInterval(timer);
+            } else {
+                element.textContent = Math.floor(current);
+            }
+        }, 16);
+    }
+
+    // Trigger animation when stats come into view
+    const observerOptions = {
+        threshold: 0.5,
+        rootMargin: '0px'
+    };
+
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                const statNumber = entry.target;
+                if (!statNumber.classList.contains('animated')) {
+                    statNumber.classList.add('animated');
+                    animateCounter(statNumber);
+                }
+            }
+        });
+    }, observerOptions);
+
+    document.querySelectorAll('.stat-number').forEach(stat => {
+        observer.observe(stat);
+    });
+
+    // Collapsible section toggle animation
+    document.querySelectorAll('.section-header').forEach(header => {
+        header.addEventListener('click', function() {
+            const toggle = this.querySelector('.section-toggle');
+            const isExpanded = this.getAttribute('aria-expanded') === 'true';
+            if (isExpanded) {
+                toggle.classList.add('collapsed');
+            } else {
+                toggle.classList.remove('collapsed');
+            }
+        });
+    });
+
+    // Advanced email protection with multiple obfuscation layers
+    function displayEmail() {
+        // Multi-layer obfuscation: split, reverse, and character codes
+        const part1 = String.fromCharCode(102, 117, 114, 107, 97, 110, 101, 114, 99, 97, 110, 56, 56); // furkanercan88
+        const part2 = String.fromCharCode(103, 109, 97, 105, 108); // gmail
+        const part3 = String.fromCharCode(99, 111, 109); // com
+        const atSymbol = String.fromCharCode(64); // @
+        const dotSymbol = String.fromCharCode(46); // .
+        
+        const email = part1 + atSymbol + part2 + dotSymbol + part3;
+        const emailDisplay = document.getElementById('email-display');
+        
+        if (emailDisplay) {
+            // Create clickable mailto link dynamically
+            const mailtoLink = document.createElement('a');
+            mailtoLink.href = 'mailto:' + email;
+            mailtoLink.textContent = email;
+            mailtoLink.style.color = 'white';
+            mailtoLink.style.textDecoration = 'none';
+            mailtoLink.style.borderBottom = '1px solid rgba(255, 255, 255, 0.5)';
+            mailtoLink.style.transition = 'all 0.3s ease';
+            
+            mailtoLink.addEventListener('mouseenter', function() {
+                this.style.borderBottomColor = 'white';
+                this.style.opacity = '0.9';
+            });
+            
+            mailtoLink.addEventListener('mouseleave', function() {
+                this.style.borderBottomColor = 'rgba(255, 255, 255, 0.5)';
+                this.style.opacity = '1';
+            });
+            
+            emailDisplay.innerHTML = '';
+            emailDisplay.appendChild(mailtoLink);
+        }
+    }
+
+    // Initialize email display when page loads
+    document.addEventListener('DOMContentLoaded', function() {
+        displayEmail();
+    });
+  </script>
+    
+  </body>
+</html>
